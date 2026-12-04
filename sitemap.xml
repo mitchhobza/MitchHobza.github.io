@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
-    <lastmod>2026-11-02T15:50:39.094Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/Index.html</loc>
-    <lastmod>2026-12-04T17:16:59.363Z</lastmod>
+    <loc>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/index.html</loc>
+    <lastmod>2026-12-04T17:26:01.001Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/index.html</loc>
@@ -19,9 +15,5 @@
   <url>
     <loc>https://your-website-url.example.com/posts/does-defense-win-championships/index.html</loc>
     <lastmod>2026-12-02T14:20:17.782Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-11-02T15:50:39.107Z</lastmod>
   </url>
 </urlset>

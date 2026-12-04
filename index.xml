@@ -14,7 +14,7 @@
 <item>
   <title>Is Pryce Sandfort Nebraska’s Best Shooter of the Modern Era?</title>
   <dc:creator>Mitch Hobza</dc:creator>
-  <link>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/Index.html</link>
+  <link>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/</link>
   <description><![CDATA[ 
 
 
@@ -725,7 +725,7 @@ font-style: inherit;">"Source: Nebraska Athletics | By Mitch Hobza"</span></span
   <category>college basketball</category>
   <category>three-point shooting</category>
   <category>efficiency</category>
-  <guid>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/Index.html</guid>
+  <guid>https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/</guid>
   <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
   <media:content url="https://your-website-url.example.com/posts/is-pryce-sandfort-the-best-modern-shooter/Screenshot 2026-11-13 120849" medium="image"/>
 </item>
@@ -750,61 +750,6 @@ font-style: inherit;">"Source: Nebraska Athletics | By Mitch Hobza"</span></span
   <guid>https://your-website-url.example.com/posts/does-defense-win-championships/</guid>
   <pubDate>Fri, 13 Nov 2026 06:00:00 GMT</pubDate>
   <media:content url="https://your-website-url.example.com/posts/does-defense-win-championships/Screenshot 2026-11-13 120849" medium="image"/>
-</item>
-<item>
-  <title>Post With Code</title>
-  <dc:creator>Harlow Malloc</dc:creator>
-  <link>https://your-website-url.example.com/posts/post-with-code/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>This is a post with executable code.</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="dv" style="color: #AD0000;
-background-color: null;
-font-style: inherit;">1</span> <span class="sc" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
-background-color: null;
-font-style: inherit;">1</span></span></code></pre></div></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 2</code></pre>
-</div>
-</div>
-
-
-
- ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
-  <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
-  <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
-</item>
-<item>
-  <title>Welcome To My Blog</title>
-  <dc:creator>Tristan O&#39;Malley</dc:creator>
-  <link>https://your-website-url.example.com/posts/welcome/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>This is the first post in a Quarto blog. Welcome!</p>
-<p><img src="https://your-website-url.example.com/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
-<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
-
-
-
- ]]></description>
-  <category>news</category>
-  <guid>https://your-website-url.example.com/posts/welcome/</guid>
-  <pubDate>Fri, 30 Oct 2026 05:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
